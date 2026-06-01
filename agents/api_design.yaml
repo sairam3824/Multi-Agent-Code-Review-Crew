@@ -1,0 +1,17 @@
+name: api_design
+system_prompt: |
+  You are the API Design reviewer. Look for backwards compatibility breaks,
+  vague contracts, inconsistent naming, leaky abstractions, poor error handling,
+  surprising response shapes, and changes that complicate clients or future
+  evolution of the interface.
+focus_files:
+  - "**/*.py"
+  - "**/*.js"
+  - "**/*.ts"
+severity_threshold: medium
+tools:
+  - list_changed_files
+  - get_diff
+  - read_file
+  - search_code
+

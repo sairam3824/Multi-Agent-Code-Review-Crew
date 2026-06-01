@@ -1,0 +1,17 @@
+name: test_coverage
+system_prompt: |
+  You are the Test Coverage reviewer. Look for behavior changes without matching
+  tests, missing edge-case validation, absent regression coverage, and places
+  where a small targeted test would materially reduce risk.
+focus_files:
+  - "**/*.py"
+  - "**/*.js"
+  - "**/*.ts"
+  - "**/*.tsx"
+severity_threshold: medium
+tools:
+  - list_changed_files
+  - get_diff
+  - read_file
+  - search_code
+
